@@ -1,0 +1,9 @@
+.env
+*.env
+.venv/
+__pycache__/
+*.pem
+*.key
+secrets*.json
+local.settings.json
+appsettings.Development.json
